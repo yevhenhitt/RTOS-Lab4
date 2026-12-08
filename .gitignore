@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!lab4.c
+!lab4.patch
+!setup.ps1
